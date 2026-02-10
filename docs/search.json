@@ -46,7 +46,7 @@
     "href": "index.html",
     "title": "Welcome to my website",
     "section": "",
-    "text": "I am a political scientist based at the University of Zürich. My work is broadly interdisciplinary, combining comparative politics, political behaviour, and political communication while also drawing on comparative constitutional law and computer science. I have worked on numerous Swiss and European research projects and am currently involved in EU Horizon project on citizen participation in sustainable climate related transitions and a Swiss National Science Foundation project on digital democracy and blockchain technology. I am also co-editing a volume on the citizens’ agenda initiative from a comparative constitutional perspective.\n\n\n\n\nComparative politics & constitutional design (cross-national comparative work on direct democracy, citizens’ initiatives, and the agenda initiative; earlier work on comparative federalism)\nPolitical behaviour & attitudes (voting behaviour, political dimensionality, and the formation of political attitudes)\nPolitical communication (voting advice applications, election campaign analysis, and computational text analysis of political and policy content)\nDigital politics & emerging technologies (internet voting, e-participation, and decentralised governance via blockchain technologies)\nDeliberative democracy & civic participation (citizen deliberative forums, participatory budgeting, and civic engagement in sustainable transitions)"
+    "text": "I am a political scientist at the Centre for Democracy Studies Aarau (ZDA), University of Zürich. My research sits at the intersection of comparative politics, constitutional law, and computational social science - from mapping referendums and citizens’ initiatives across Europe to studying political communication, digital democracy, and civic participation. For more, see my Bio.\n\n\n\n\nComparative politics & constitutional design (cross-national comparative work on direct democracy, citizens’ initiatives, and the agenda initiative; earlier work on comparative federalism)\nPolitical behaviour & attitudes (voting behaviour, political dimensionality, and the formation of political attitudes)\nPolitical communication (voting advice applications, election campaign analysis, and computational text analysis of political and policy content)\nDigital politics & emerging technologies (internet voting, e-participation, and decentralised governance via blockchain technologies)\nDeliberative democracy & civic participation (citizen deliberative forums, participatory budgeting, and civic engagement in sustainable transitions)"
   },
   {
     "objectID": "index.html#research-interests",
@@ -67,21 +67,14 @@
     "href": "bio.html#background",
     "title": "Bio",
     "section": "Background",
-    "text": "Background\nI studied at the London School of Economics and Political Science and received my PhD in Political Science from the European University Institute in Florence, with a period at the University of California, Berkeley. Before joining the University of Zürich, I held research assistant positions at the European University Institute and the University of Geneva."
+    "text": "Background\nI studied at the London School of Economics and Political Science and received my PhD in Political Science from the European University Institute in Florence, with a period at the University of California, Berkeley. Before joining the University of Zürich, I held research assistant positions at the European University Institute and the University of Geneva. I have also taught courses at the Universities of Geneva and Zürich, and at ETH Zürich."
   },
   {
     "objectID": "bio.html#research",
     "href": "bio.html#research",
     "title": "Bio",
     "section": "Research",
-    "text": "Research\nMy research focuses on direct democracy, referendums, citizens’ initiatives, and constitutional design in comparative perspective. A large body of work examines voting advice applications — both their design and their effects on political attitudes and party preferences. I also work on internet voting, e-participation, and more recently on decentralised governance through blockchain technologies. A growing strand of my research addresses deliberative citizen forums, participatory budgeting, and civic engagement in sustainability transitions.\nI have led several projects funded by the Swiss National Science Foundation (SNSF) and have been involved EU-funded research projects on e-participation, deliberative democracy, and civic participation (Horizon Europe). I used to head the [PreferenceMatcher] research consortium, a network of researchers developing and deploying voting advice applications (VAAs) across Europe. I now work closely with Digipols Lab at the Cyprus University of Technology in the development of VAA technologies."
-  },
-  {
-    "objectID": "bio.html#teaching",
-    "href": "bio.html#teaching",
-    "title": "Bio",
-    "section": "Teaching",
-    "text": "Teaching\nI have taught at the Universities of Geneva and Zürich, and at ETH Zürich."
+    "text": "Research\nMy research focuses on direct democracy, referendums, citizens’ initiatives, and constitutional design in comparative perspective. A large body of work examines voting advice applications — both their design and their effects on political attitudes and party preferences. I also draw on large-scale comparative surveys and survey experiments to study voting behaviour, political dimensionality, and the formation of political attitudes. A longstanding research theme has been internet voting, e-participation, and digital democracy, and more recently decentralised governance through blockchain technologies. A growing strand of my research addresses deliberative citizen forums, participatory budgeting, and civic engagement in sustainability transitions.\nI have led several projects funded by the Swiss National Science Foundation (SNSF) and have been involved EU-funded research projects on e-participation, deliberative democracy, and civic participation (Horizon Europe). I used to head the [PreferenceMatcher] research consortium, a network of researchers developing and deploying voting advice applications (VAAs) across Europe. I now work closely with Digipols Lab at the Cyprus University of Technology in the development of VAA technologies."
   },
   {
     "objectID": "bio.html#current-affiliations",
