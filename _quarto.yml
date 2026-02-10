@@ -1,0 +1,41 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - "*.qmd"
+    - "!old-index.qmd"
+    - "!prompts/"
+
+website:
+  title: "Fernando Mendez"
+  site-url: "https://fmendez-research.github.io"
+  description: "Research website of Fernando Mendez"
+  
+  navbar:
+    background: primary
+    search: true
+    left:
+      - text: "Home"
+        file: index.qmd
+      - text: "Research"
+        file: research.qmd
+      - text: "Publications"
+        file: publications.qmd
+      - text: "Data & Apps"
+        file: data.qmd
+      - text: "Bio"
+        file: bio.qmd
+
+  page-footer:
+    center: "© 2026 Fernando Mendez"
+
+format:
+  html:
+    theme: 
+      - flatly
+      - brand
+    css: styles.css
+    toc: true
+    toc-depth: 2
+    code-copy: true
+    code-overflow: wrap

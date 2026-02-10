@@ -1,0 +1,12 @@
+/.quarto/
+/_site/
+/.vscode/
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+.DS_Store
+
+**/*.quarto_ipynb
+/prompts/

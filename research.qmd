@@ -1,0 +1,170 @@
+---
+title: "Research"
+---
+
+My work spans five interconnected areas  -from comparative constitutional design and direct democracy to deliberative democracy, political behaviour, and digital politics. Across all areas, I draw on a range of methods including large-scale comparative surveys, computational text analysis, supervised machine learning, and survey experiments. For a comprehensive list of publications, see the [Publications](publications.qmd) page.
+
+## Comparative Politics & Constitutional Design
+
+Cross-national comparative study of direct democracy, constitutional design, and federal systems. A major strand of this work focuses on referendums and citizens' initiatives across European states, combining legal-institutional analysis with large-N comparative data. Earlier work includes comparative federalism. Ongoing work includes a co-edited volume examining the agenda initiative — one of the least well-studied instruments of direct democracy — from a comparative constitutional perspective.
+
+::: callout-note
+## Work in progress
+*Between Representative and Direct Democracy: The Agenda Initiative from Comparative Constitutional Perspective* — co-edited volume with Mario Mendez and Daniel Moeckli (in preparation).
+:::
+
+### Selected publications
+
+- Moeckli, D., **Mendez, F.**, Labud, M., & Reimann, N. (2025). [Mapping the European landscape of citizens' initiatives](https://doi.org/10.1177/00323217251334530). *Political Studies*.
+
+- **Mendez, F.**, & Mendez, M. (2022). Agenda initiatives in comparative context. In Qvortrup, M. & Vancic, D. (eds), *Complementary Democracy: The Art of Deliberative Listening*. De Gruyter. [[link]](https://doi.org/10.1515/9783110747331-006)
+
+- **Mendez, F.**, & Mendez, M. (2022). Referendums and European integration. In Garben, S. & Gormley, L. (eds), *Oxford Encyclopedia of EU Law*.
+
+- **Mendez, F.**, & Mendez, M. (2021). EU accession referendums. In Smith, J. (ed), *The Palgrave Handbook of European Referendums*. Palgrave Macmillan. [[link]](https://doi.org/10.1007/978-3-030-55803-1_24)
+
+- **Mendez, F.**, & Mendez, M. (2020). The law and politics of direct democracy in the EU. In Cardwell, P.J. & Granger, M-P. (eds), *Research Handbook on the Politics of EU Law*. Edward Elgar. [[link]](https://doi.org/10.4337/9781788971287.00014)
+
+- **Mendez, F.** (2020). A paradigm shift in national referendums on Europe. In Rose, R. (ed), *How Referendums Challenge European Democracy*. Palgrave.
+
+- **Mendez, F.**, & Germann, M. (2018). [Contested sovereignty: Mapping referendums on sovereignty over time and space](https://doi.org/10.1017/S0007123415000563). *British Journal of Political Science*.
+
+- **Mendez, F.**, & Mendez, M. (2018). Referendums on European integration: Crisis solving or crisis inducing? In Morel, L. & Qvortrup, M. (eds), [*Routledge Compendium on Direct Democracy*](https://www.routledgehandbooks.com/doi/10.4324/9780203713181-23).
+
+- **Mendez, F.**, Zwicky, R., & Kübler, D. (2018) Taking stock of the European Citizens’ Initiative: Democratic potential and possible institutional trajectories. In Levi-Faur, D., & van Waarden, F. (eds) [Democratic empowerment in the European Union.](https://www.elgaronline.com/edcollchap/edcoll/9781788113557/9781788113557.00011.xml)
+
+- **Mendez, F.**, & Mendez, M. (2017). [Referendums on EU matters](https://www.europarl.europa.eu/RegData/etudes/STUD/2017/571402/IPOL_STU%282017%29571402_EN.pdf). Study commissioned by the European Parliament.
+
+- **Mendez, F.**, & Mendez, M. (2017). [The promise and perils of direct democracy for the European Union](https://doi.org/10.1017/cel.2017.7). *Cambridge Yearbook of European Legal Studies*.
+
+- **Mendez, F.**, & Mendez, M. (2016). The European Union and direct democracy: An overview. In Ruth, S., Welp, Y. & Whitehead, L. (eds), *Let the People Rule? Direct Democracy in the Twenty-First Century*. ECPR Press.
+
+- **Mendez, F.**, Mendez, M., & Triga, V. (2014). [*Referendums and the European Union: A comparative inquiry*](https://doi.org/10.1017/CBO9781139524117). Cambridge University Press.
+
+- **Mendez, F.** (2014). Dilemmas of European integration: Beyond the Lisbon constitutional settlement. In Kübler, D. & Stojanović, N. (eds), *Democracy in the European Union*. Schulthess.
+
+- Wheatley, J., & **Mendez, F**. (2013). [Patterns of Constitutional Design: The Role of Citizens and Elites in Constitution-Making] (1st ed.). Routledge. (https://doi.org/10.4324/9781315599762)
+
+- **Mendez, F.** (2013). To hold or not to hold a referendum? Auerian insights on popular sovereignty. In Good, A. & Platipodis, B. (eds), *Direkte Demokratie*. Stämpfli.
+
+- **Mendez, F.**, & Mendez, M. (2011). Referendums and European integration: Beyond the Lisbon vote. *Public Law*, 2, 223–229.
+
+- **Mendez, F.**, Mendez, M., & Triga, V. (2010). [Charting the rise (and fall?) of Direct Democracy in the European Union: How comparative federalism can help us understand the interplay of direct democracy and European integration.](https://www.zora.uzh.ch/server/api/core/bitstreams/76a7f497-97e4-444b-aec8-2751886309f0/content) Revista de Ciencia Política, 29(1), 57-83.
+
+- **Mendez, F.**, & Triga, V. (2009). Constitution-making, constitutional convention and conflict resolution: Lessons drawing for Cyprus. *Journal of Southern Europe and the Balkans*, 11(4), 363–380.
+
+## Political Behaviour & Attitudes
+
+Voting behaviour, party competition, and political attitude formation. Much of this research draws on data generated by voting advice applications and large-scale comparative surveys to study how citizens locate themselves and parties in ideological space, and how external events and contextual factors shape political attitudes.
+
+::: callout-note
+## Work in Progress
+- Manuscript in preparation investigating the determinants of climate change attitudes
+:::
+
+### Selected publications
+
+- Germann, M., Godefroidt, A., & **Mendez, F.** (Forthcoming). Desensitization or enduring impact? Revisiting the effect of Islamist terrorism on political attitudes. *European Journal of Political Research*.
+
+- Germann, M., **Mendez, F.**, Wheatley, J., Djouvas, C., Nezi, R., & Wall, M. (2025). [Improving issue representation with candidate-level voting advice applications](https://doi.org/10.1111/1475-6765.70024). *European Journal of Political Research*.
+
+- Wheatley, J., & **Mendez, F.** (2021). [Reconceptualizing dimensions of political competition in Europe: A demand-side approach](https://doi.org/10.1017/S0007123418000571). *British Journal of Political Science*, 51(1), 40–59.
+
+- Garry, J., Tilly, J., Matthews, N., **Mendez, F.** & Wheatley, J.  (2018). [Does receiving advice from voter advice applications affect public opinion in deeply divided societies? Evidence from a field experiment in Northern Ireland](https://doi.org/10.1177/1354068818818789). *Party Politics*.
+
+- **Mendez, F.** (2017). [Modeling proximity and directional decisional logic: What can we learn from applying statistical learning techniques to VAA-generated data?](https://doi.org/10.1080/17457289.2016.1269113) *Journal of Elections, Public Opinion and Parties*.
+
+- **Mendez, F.**, & Germann, M. (2016). [Dynamic scale validation reloaded: Assessing the psychometric properties of latent measures of ideology in VAA spatial maps](https://doi.org/10.1007/s11135-015-0186-0). *Quality & Quantity*.
+
+- Germann, M., **Mendez, F.**, Wheatley, J., & Serdült, U. (2015). Spatial maps in voting advice applications: The case for dynamic scale validation. *Acta Politica*, 50(2), 214–238.
+
+- Wheatley, J., Carman, C., **Mendez, F.**, & Mitchell, J. (2014). The dimensionality of the Scottish political space: Results from an experiment on the 2011 Holyrood elections. *Party Politics*, 20(6), 864–878.
+
+- **Mendez, F.**, & Wheatley, J. (2014). Mapping political parties in the ideological space with VAA data. In Garzia, D. & Marschall, S. (eds), *Matching Voters with Parties and Candidates*. ECPR Press.
+
+## Political Communication
+
+Voting advice applications (design, effects, and applied development), election campaign communication, and computational text analysis of political and policy content. VAA-related work spans the applied side -building and deploying tools across European elections- and the analytical side, studying their effects on political attitudes and party preferences. Text analysis work includes topic modelling and sentiment analysis of news coverage and EU policy communication.
+
+::: callout-note
+## Current work
+Active development of new voting advice applications with collaborators across Europe.
+:::
+
+### Selected publications
+
+- Germann, M., **Mendez, F.**, & Gemenis, K. (2023). [Do voting advice applications affect party preferences? Evidence from field experiments in five European countries](https://doi.org/10.1080/10584609.2023.2181896). *Political Communication*, 40(5), 596–614.
+
+- Mendez, C., **Mendez, F.**, Triga, V., & Carrascosa, J. (2020). [EU cohesion policy under the media spotlight: Exploring territorial and temporal patterns in news coverage and tone](https://onlinelibrary.wiley.com/doi/full/10.1111/jcms.13016). *Journal of Common Market Studies*.
+
+- Mendez, C., Gazzola, M., Clement-Wilz, L., Triga, V., **Mendez, F.**, Djouvas, C., Charamboulos, A., & Bachtler, J. (2022). [The European Union's approach to multilingualism in its own communication policy](https://www.europarl.europa.eu/thinktank/en/document/IPOL_STU(2022)699648). European Parliament.
+
+- Mendez, C., Triga, V., Bachtler, J., Djouvas, C., **Mendez, F.**, & Stier, S. (2020).[The visibility and communication of cohesion policy in online media](https://www.europarl.europa.eu/RegData/etudes/STUD/2019/629196/IPOL_STU(2019)629196_EN.pdf). European Parliament REGI Committee.
+
+- Triga, V., **Mendez, F.**, & Djouvas, C. (2018). [Post-crisis political normalisation? The Cyprus 2018 presidential elections in context](https://doi.org/10.1080/13608746.2018.1511347). *South European Society and Politics*.
+
+- Gemenis, K., **Mendez, F.**, & Wheatley, J. (2018). [Helping citizens to locate political parties in the policy space: A dataset for the 2014 elections to the European Parliament](https://doi.org/10.1163/24523666-00401002). *Research Data Journal for the Humanities and Social Sciences*.
+
+- Tsapatsoulis, N., Agathokleous, M., Djouvas, C., & **Mendez, F.** (2015). On the design of social voting recommendation applications. *International Journal on Artificial Intelligence Tools*, 24(03).
+
+- Katakis, I., Tsapatsoulis, N., Triga, V., **Mendez, F.**, & Djouvas, K. (2014). [Social voting advice applications — definitions, challenges, datasets and evaluations](https://doi.org/10.1109/TCYB.2013.2279019). *IEEE Transactions on Cybernetics*.
+
+- **Mendez, F.** (2012). Matching voters with political parties and candidates: An empirical test of four algorithms. *International Journal of Electronic Governance*, 5(3/4), 264–278.
+
+## Digital Politics & Emerging Technologies
+
+E-participation, internet voting, and digital governance. Earlier work examined the evolution of internet voting in Switzerland, combining public voter registry data with survey analysis to study uptake and fidelity. Current work focuses on blockchain technology and decentralised autonomous organisations (DAOs) as novel governance structures, exploring what their decision-making mechanisms can offer for digital democracy.
+
+::: callout-note
+## Current work
+SNSF-funded project: *Decentralised Decision-Making in DAOs: Learning for Digital Democracy* — with the UZH Blockchain Center, ZHAW, and the UZH Centre for Democracy Studies Aarau (ZDA).
+:::
+
+### Selected publications
+
+- **Mendez, F.**, & Serdült, U. (2017). [What drives fidelity to internet voting? Evidence from the roll-out of internet voting in Switzerland](https://www.sciencedirect.com/science/article/abs/pii/S0740624X17301624). *Government and Information Quarterly*.
+
+- Djouvas, C., **Mendez, F.**, & Tsapatsoulis, N. (2016). [Mining online political opinion surveys for suspect entries: An interdisciplinary comparison](https://www.researchgate.net/publication/311357308_Mining_online_political_opinion_surveys_for_suspect_entries_An_interdisciplinary_comparison). *Journal of Innovation in Digital Ecosystems*.
+
+- Serdult, U., Germann, M., **Mendez, F.**, Portenier, A., & Wellig, C. (2015). Fifteen years of internet voting in Switzerland. In *eDemocracy & eGovernment (ICEDEG)*. IEEE Xplore, 126–132.
+
+- Serdult, U., Germann, M., Harris, M., **Mendez, F.**, & Portenier, A. (2015). Who are the internet voters? In Tambouris, E. et al. (eds), *Electronic Government and Electronic Participation*. IOS Press.
+
+- **Mendez, F.**, & Serdült, U. (2014). From initial idea to piecemeal implementation: Switzerland's first decade of internet voting reviewed. In Zissis, D. & Lekkas, D. (eds), *Design, Development, and Use of Secure Electronic Voting Systems*. IGI Global.
+
+- **Mendez, F.** (2014). What's behind a matching algorithm: A critical assessment of how VAAs produce voting recommendations. In Garzia, D. & Marschall, S. (eds), *Matching Voters with Parties and Candidates*. ECPR Press.
+
+- **Mendez, F.** (2013). EU-Democracy & E-Democracy: Can the two be reconciled? In Demetriou, K. (ed), *Democracy in Transition*. Springer.
+
+- Garcia, D., **Mendez, F.**, Serdült, U., & Schweitzer, F. (2012). Political polarization and popularity in online participatory media. *Proceedings of the 21st ACM International Conference on Information and Knowledge Management (CIKM)*, 3–10.
+
+- **Mendez, F.**, & Mendez, M. (2010). Comparing privacy regimes: Federal theory and the politics of privacy regulation in the European Union and the United States. *Publius: Journal of Federalism*.
+
+- **Mendez, F.** (2010). Elections and the internet: On the difficulties of 'upgrading' elections in the digital era. *Representation*, 46(4), 459–469.
+
+- **Mendez, F.** (2009). Democracy and new technologies: Democratic innovation or illusion? In *Dilemmas in Globalization*. Global Progressive Forum.
+
+- **Mendez, F.**, & Trechsel, A. (2005). [*The European Union and E-Voting*](https://www.amazon.com/European-Electronic-Routledge-Advances-Politics/dp/0415328799). Routledge.
+
+- **Mendez, F.** (2005). [The European Union and cybercrime: Insights from comparative federalism](https://doi.org/10.1080/13501760500091652). *Journal of European Public Policy*, 12(3), 509–527.
+
+- Kies, R., **Mendez, F.**, Schmitter, P., & Trechsel, A. (2004). Evaluation of the use of new technologies in order to facilitate democracy in Europe. Study for the European Parliament (STOA).
+
+- Trechsel, A., **Mendez, F.**, & Kies, R. (2002). Remote voting via the Internet? The Canton of Geneva Pilot Project. In Gritzalis, D. (ed), *Secure Electronic Voting*. Kluwer.
+
+## Deliberative Democracy & Civic Participation
+
+A new area of work examining citizen deliberative forums, participatory budgeting, and civic engagement in policy processes. This research combines conjoint survey experiments with large-scale comparative surveys to study how citizens evaluate deliberative processes, and how socio-economic context and political trust shape attitudes towards climate and sustainability policy.
+
+::: callout-note
+## Work in Progress
+- Manuscript in preparation investigating Deliberative forums as complements to representative democracy
+:::
+
+### Selected publications
+
+- **Mendez, F.**, Benli-Trichet, M., & Serdült, U (2024) Democratising jUst Sustainability Transitions Citizen survey: Measuring participation. DUST Horizon Europe.
+
+- Georgieva, N., Ferry, M., Balz, V. (Ed.), & **Mendez, F.** (Ed.) (2024). [Civic participation in just sustainability transition initiatives: Scope, depth and determining factors](https://www.dustproject.eu/releases-d3-4). DUST Horizon Europe.
+
+- **Mendez, F.** (2022). [Participatory budgeting: Framing analysis](https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5e8087899&appId=PPGMS). DEMOTEC Horizon Europe.

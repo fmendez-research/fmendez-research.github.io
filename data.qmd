@@ -1,0 +1,15 @@
+---
+title: "Data & Apps"
+---
+
+This page provides access to datasets and interactive applications developed as part of my research.
+
+## Datasets
+
+Information about publicly available datasets will be listed here.
+
+## Interactive Applications
+
+Links to interactive applications and tools will be listed here.
+
+*Content coming soon*

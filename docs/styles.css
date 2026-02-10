@@ -1,0 +1,14 @@
+/* Custom styles */
+.profile-photo {
+  border-radius: 50%;
+  margin-right: 20px;
+}
+
+.research-area {
+  margin-bottom: 2rem;
+}
+
+.contact-info {
+  margin-top: 1rem;
+  font-style: italic;
+}

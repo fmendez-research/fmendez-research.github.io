@@ -1,0 +1,37 @@
+---
+title: ""
+toc: false
+---
+
+::: {.grid}
+
+::: {.g-col-4}
+![](images/fm.png){width=130px .profile-photo}
+:::
+
+::: {.g-col-8}
+
+# Welcome to my website
+
+I am a political scientist based at the University of Zürich. My work is broadly interdisciplinary, combining comparative politics, political behaviour, and political communication while also drawing on comparative constitutional law and computer science. I have worked on numerous Swiss and European research projects and am currently involved in EU Horizon project on citizen participation in sustainable climate related transitions and a Swiss National Science Foundation project on digital democracy and blockchain technology. I am also co-editing a volume on the citizens' agenda initiative from a comparative constitutional perspective.
+
+:::
+
+::: {.g-col-7}
+
+## Research interests
+
+- **Comparative politics & constitutional design** (cross-national comparative work on direct democracy, citizens' initiatives, and the agenda initiative; earlier work on comparative federalism)
+- **Political behaviour & attitudes** (voting behaviour, political dimensionality, and the formation of political attitudes)
+- **Political communication** (voting advice applications, election campaign analysis, and computational text analysis of political and policy content)
+- **Digital politics & emerging technologies** (internet voting, e-participation, and decentralised governance via blockchain technologies)
+- **Deliberative democracy & civic participation** (citizen deliberative forums, participatory budgeting, and civic engagement in sustainable transitions)
+
+:::
+
+::: {.g-col-5}
+![](images/wordcloudBlue.png){fig-align="center" width=120%}
+:::
+
+
+:::
