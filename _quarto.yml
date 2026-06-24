@@ -25,6 +25,11 @@ website:
         file: data.qmd
       - text: "Bio"
         file: bio.qmd
+    right:
+      - icon: mortarboard-fill
+        href: https://scholar.google.com/citations?user=kA5Nwz8AAAAJ&hl=en
+        aria-label: Google Scholar
+        text: "Google Scholar"
 
   page-footer:
     center: "© 2026 Fernando Mendez"
