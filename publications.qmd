@@ -6,9 +6,11 @@ A comprehensive list of publications organized by type, in reverse chronological
 
 ## Forthcoming
 
-- Germann, M., Godefroidt, A., & **Mendez, F.** (Forthcoming). Desensitization or enduring impact? Revisiting the effect of Islamist terrorism on political attitudes. *European Journal of Political Research*.
+- Germann, M., Cioroianu, I., **Mendez, F.**, & Tziouvas, C.(Forthcoming). Advice Taken? Revisiting the Effects of Voting Advice Applications *European Journal of Political Research*.
 
 ## Journal Articles
+
+- Germann, M., Godefroidt, A., & **Mendez, F.** (2026). [Does Islamist terrorism still affect political attitudes?](https://doi.org/10.1017/S1475676526101017). *European Journal of Political Research*.
 
 - Germann, M., **Mendez, F.**, Wheatley, J., Djouvas, C., Nezi, R., & Wall, M. (2025). [Improving issue representation with candidate-level voting advice applications](https://doi.org/10.1111/1475-6765.70024). *European Journal of Political Research*.
 
