@@ -26,10 +26,9 @@ website:
       - text: "Bio"
         file: bio.qmd
     right:
-      - icon: mortarboard-fill
+      - text: '<i class="bi bi-mortarboard-fill" role="img" aria-label="Google Scholar"></i> Google Scholar'
         href: https://scholar.google.com/citations?user=kA5Nwz8AAAAJ&hl=en
-        aria-label: Google Scholar
-        text: "Google Scholar"
+        target: _blank
 
   page-footer:
     center: "© 2026 Fernando Mendez"
